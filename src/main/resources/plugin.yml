@@ -1,0 +1,74 @@
+name: JerinexStaff
+version: 1.0.0
+main: com.jerinex.staff.JerinexStaff
+api-version: '1.21'
+author: Jerinex
+commands:
+  mute:
+    description: Temporarily mute a player
+    permission: jerinexstaff.moderate
+  ban:
+    description: Temporarily ban a player
+    permission: jerinexstaff.moderate
+  kick:
+    description: Kick a player
+    permission: jerinexstaff.moderate
+  staff:
+    description: Staff command help
+    permission: jerinexstaff.staff
+  unmute:
+    description: Unmute a player
+    permission: jerinexstaff.moderate
+  unban:
+    description: Unban a player
+    permission: jerinexstaff.moderate
+  warn:
+    description: Warn a player
+    permission: jerinexstaff.moderate
+  warnings:
+    description: View player warnings
+    permission: jerinexstaff.moderate
+  freeze:
+    description: Freeze a player
+    permission: jerinexstaff.moderate
+  unfreeze:
+    description: Unfreeze a player
+    permission: jerinexstaff.moderate
+  vanish:
+    description: Toggle staff vanish
+    permission: jerinexstaff.staff
+  staffchat:
+    description: Private staff chat
+    permission: jerinexstaff.staff
+  clearchat:
+    description: Clear public chat
+    permission: jerinexstaff.moderate
+  slowchat:
+    description: Set public chat delay
+    permission: jerinexstaff.moderate
+  staffmode:
+    description: Toggle staff mode
+    permission: jerinexstaff.staff
+  check:
+    description: Inspect player information
+    permission: jerinexstaff.inspect
+  invsee:
+    description: Inspect player inventory
+    permission: jerinexstaff.inspect
+  endersee:
+    description: Inspect player ender chest
+    permission: jerinexstaff.inspect
+  troll:
+    description: Operator trolling utilities
+    permission: jerinexstaff.operator
+permissions:
+  jerinexstaff.staff:
+    default: op
+  jerinexstaff.moderate:
+    default: op
+  jerinexstaff.inspect:
+    default: op
+  jerinexstaff.operator:
+    default: op
+  jerinexstaff.secret:
+    default: op
