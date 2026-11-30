@@ -1,7 +1,7 @@
 package com.jerinex.staff;
 
 import org.bukkit.*;
-import org.bukkit.ban.BanList;
+import org.bukkit.BanList;
 import org.bukkit.command.*;
 import org.bukkit.configuration.file.YamlConfiguration;
 import org.bukkit.entity.Player;
